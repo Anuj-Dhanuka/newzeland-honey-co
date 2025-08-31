@@ -1,0 +1,139 @@
+
+.taste-profile-section {
+  margin-bottom: 20px;
+}
+
+.taste-profile-section h4 {
+  font-size: 13px;
+  line-height: 1.33;
+  letter-spacing: 0.107em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  color: #313131;
+  font-weight: 400;
+}
+
+.taste-slider-container {
+  position: relative;
+}
+
+.taste-slider {
+  height: 2px;
+  background: linear-gradient(90deg, 
+    #E87722 0%,
+    #E10600 15%,
+    #CE0F69 30%,
+    #830065 45%,
+    #0085CA 60%,
+    #3BAD4E 75%,
+    #203E96 100%
+  );
+  border-radius: 2px;
+  position: relative;
+  margin-bottom: 12px;
+  box-shadow: none;
+}
+
+.taste-indicator {
+  position: absolute;
+  top: -8px;
+  width: 18px;
+  height: 18px;
+  background-color: #FFFFFF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  z-index: 10;
+  border: 1px solid #830065;
+}
+
+.taste-indicator:hover {
+  transform: scale(1.1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.indicator-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #830065;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.taste-indicator:hover .indicator-dot {
+  background-color: #203E96;
+}
+
+.taste-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  line-height: 1.34;
+  color: #313131;
+}
+
+.taste-left,
+.taste-right {
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.taste-left {
+  color: #A67C52;
+  font-weight: 600;
+}
+
+.taste-right {
+  color: #2D4A66;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .taste-profile-section {
+    text-align: center;
+  }
+  
+  .taste-slider {
+    height: 3px;
+  }
+  
+  .taste-indicator {
+    width: 24px;
+    height: 24px;
+    top: -10.5px;
+  }
+  
+  .indicator-dot {
+    width: 10px;
+    height: 10px;
+  }
+  
+  .taste-labels {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .taste-slider {
+    height: 3px;
+  }
+  
+  .taste-indicator {
+    width: 20px;
+    height: 20px;
+    top: -8.5px;
+  }
+  
+  .indicator-dot {
+    width: 8px;
+    height: 8px;
+  }
+  
+  .taste-labels {
+    font-size: 10px;
+  }
+}

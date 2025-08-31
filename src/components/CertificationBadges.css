@@ -1,0 +1,33 @@
+.certifications {
+  display: flex;
+  gap: 39.67px;
+  margin-bottom: 34px;
+  flex-wrap: wrap;
+}
+
+.certifications img {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .certifications {
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .certifications img {
+    height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .certifications {
+    gap: 15px;
+  }
+  
+  .certifications img {
+    height: 40px;
+  }
+}

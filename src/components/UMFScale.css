@@ -1,0 +1,137 @@
+.umf-scale-section {
+  border-top: 0.5px solid rgba(49, 49, 49, 0.2);
+  padding-top: 16px;
+  margin-bottom: 16px;
+}
+
+.umf-scale-section h4 {
+  font-size: 13px;
+  line-height: 1.33;
+  letter-spacing: 0.107em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  color: #313131;
+  font-weight: 400;
+}
+
+.umf-options {
+  display: flex;
+  gap: 2px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding-bottom: 3px;
+}
+
+.umf-option {
+  position: relative;
+  font-size: 10px;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  text-align: center;
+  padding: 6px 12px 8px;
+  border-bottom: 2px solid var(--scale-color);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #313131;
+  background-color: transparent;
+  border-radius: 3px 3px 0 0;
+  white-space: nowrap;
+  flex-shrink: 0;
+  min-width: 65px;
+}
+
+.umf-option:nth-child(1) { 
+  --scale-color: #A67C52;
+  --scale-color-rgb: 166, 124, 82;
+}
+.umf-option:nth-child(2) { 
+  --scale-color: #D4945A;
+  --scale-color-rgb: 212, 148, 90;
+}
+.umf-option:nth-child(3) { 
+  --scale-color: #E6B566;
+  --scale-color-rgb: 230, 181, 102;
+}
+.umf-option:nth-child(4) { 
+  --scale-color: #8B4B8C;
+  --scale-color-rgb: 139, 75, 140;
+}
+.umf-option:nth-child(5) { 
+  --scale-color: #5E4B8C;
+  --scale-color-rgb: 94, 75, 140;
+}
+.umf-option:nth-child(6) { 
+  --scale-color: #4A6B8A;
+  --scale-color-rgb: 74, 107, 138;
+}
+.umf-option:nth-child(7) { 
+  --scale-color: #2D4A66;
+  --scale-color-rgb: 45, 74, 102;
+}
+
+.umf-option:hover {
+  background-color: rgba(var(--scale-color-rgb), 0.08);
+  transform: translateY(-1px);
+}
+
+.umf-label {
+  display: block;
+  transition: all 0.3s ease;
+}
+
+.umf-option.active {
+  background-color: var(--scale-color);
+  color: #FFFFFF;
+  font-weight: 600;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(var(--scale-color-rgb), 0.3);
+}
+
+.umf-option.active .umf-label {
+  font-weight: 600;
+}
+
+.active-indicator {
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  border-radius: 1.5px;
+}
+
+@media (max-width: 768px) {
+  .umf-scale-section {
+    text-align: center;
+  }
+  
+  .umf-options {
+    justify-content: flex-start;
+    gap: 1px;
+  }
+  
+  .umf-option {
+    font-size: 9px;
+    padding: 4px 8px 6px;
+    min-width: 55px;
+  }
+}
+
+@media (max-width: 480px) {
+  .umf-options {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px;
+  }
+  
+  .umf-option {
+    font-size: 8px;
+    padding: 3px 6px 5px;
+    min-width: 45px;
+  }
+  
+  .active-indicator {
+    height: 2px;
+    bottom: -2px;
+  }
+}

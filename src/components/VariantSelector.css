@@ -1,0 +1,110 @@
+/* Variant Selector - Exact Figma Sizing and Images */
+.variant-selector {
+  margin-bottom: 28px;
+}
+
+.variant-label {
+  display: block;
+  font-size: 13px;
+  line-height: 1.5;
+  letter-spacing: 0.107em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+  color: #313131;
+  font-weight: 400;
+}
+
+.current-variant {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.33;
+  margin-bottom: 16px;
+  color: #313131;
+}
+
+.variant-options {
+  display: grid;
+  grid-template-columns: repeat(4, 130px);
+  gap: 20px;
+  margin-bottom: 0;
+  justify-content: flex-start;
+}
+
+.variant-option {
+  width: 130px;
+  height: 130px;
+  border-radius: 25px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+  background: transparent;
+  overflow: hidden;
+}
+
+.variant-option:hover {
+  border-color: #F1B434;
+  transform: none;
+  box-shadow: none;
+}
+
+.variant-option.selected {
+  border-color: #F1B434;
+  box-shadow: none;
+}
+
+.jar-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  position: relative;
+}
+
+.jar-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: none;
+  transition: transform 0.3s ease;
+}
+
+.variant-option:hover .jar-image {
+  transform: scale(1.03);
+}
+
+.variant-option.selected .jar-image {
+  transform: scale(1.06);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .variant-options {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    justify-items: center;
+  }
+  
+  .variant-option {
+    width: 110px;
+    height: 110px;
+  }
+}
+
+@media (max-width: 480px) {
+  .variant-options {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+  
+  .variant-option {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .jar-container {
+    padding: 8px;
+  }
+}
